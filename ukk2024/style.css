@@ -1,0 +1,26 @@
+* { box-sizing: border-box; } /* Ukuran elemen termasuk padding */
+body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #f3f7f4; color: #17261d; } /* Gaya dasar */
+header { text-align: center; padding: 24px 16px; background: #14532d; color: #fff; border-bottom: 6px solid #facc15; } /* Kop hijau, garis kuning */
+header img { width: 72px; } /* Ukuran logo */
+header h1, header h2, header p { margin: 4px 0; } /* Jarak teks kop */
+header h1 { font-size: 1.5rem; } /* Ukuran judul */
+header h2 { font-size: 1.1rem; } /* Ukuran nama sekolah */
+main { max-width: 960px; margin: 24px auto; padding: 0 16px; } /* Konten di tengah */
+.kotak { background: #fff; border: 1px solid #d5e2d9; border-radius: 10px; padding: 18px; } /* Kotak putih */
+form { max-width: 420px; margin: 0 auto 28px; } /* Posisi form */
+label { display: block; margin-bottom: 12px; font-weight: 600; } /* Gaya label */
+input { display: block; width: 100%; margin-top: 4px; padding: 9px; border: 1px solid #aabdb0; border-radius: 6px; font: inherit; } /* Gaya input */
+input:focus { outline: 3px solid #facc15; } /* Sorotan saat diisi */
+button { width: 100%; padding: 11px; border: 0; border-radius: 6px; background: #15803d; color: #fff; font: inherit; cursor: pointer; } /* Gaya tombol */
+button:hover { background: #166534; } /* Warna saat disorot */
+.gulir { overflow-x: auto; } /* Geser ke samping di layar kecil */
+table { width: 100%; border-collapse: collapse; background: #fff; } /* Gaya tabel */
+th, td { padding: 10px; border: 1px solid #d5e2d9; text-align: left; } /* Gaya sel */
+th { background: #dcfce7; } /* Warna kepala tabel */
+tr:nth-child(odd) td { background: #f8fbf9; } /* Warna selang-seling */
+a { color: #1d4ed8; } /* Warna tautan */
+.lulus { color: #15803d; font-weight: 700; } /* Teks hijau untuk lulus */
+.gagal { color: #b91c1c; font-weight: 700; } /* Teks merah untuk tidak lulus */
+.ringkasan { display: flex; flex-wrap: wrap; gap: 12px; } /* Statistik berjajar */
+.ringkasan p { flex: 1; min-width: 200px; } /* Lebar kotak statistik */
+.ringkasan strong { display: block; font-size: 1.8rem; } /* Angka besar */
